@@ -33,3 +33,41 @@ Mi enfoque: **llevar sistemas legacy (PowerBuilder + SQL Server) a aplicaciones 
 
 - LinkedIn: www.linkedin.com/in/alexander-rodríguez-533551405
 - Correo: alexrr100@gmail.com
+
+---
+
+# Hi, I'm Alexander Rodríguez 👋
+
+**Full-stack .NET developer in training · 30+ years in banking IT · Legacy modernization and cybersecurity**
+
+📍 San José, Costa Rica
+
+## About me
+
+I've spent more than three decades in banking technology across Costa Rica and Panama, leading IT, infrastructure and cybersecurity. Now I'm getting back to code to combine that experience with modern web development.
+
+My focus: **turning legacy systems (PowerBuilder + SQL Server) into secure, cloud-based web applications**, without losing the business rules that make them valuable.
+
+## What I already know
+
+- **Databases:** SQL Server (version 6.5 through the current release)
+- **Development:** PowerBuilder (versions 9 to 2022)
+- **Cloud and infrastructure:** Microsoft Azure
+- **Security:** cybersecurity in regulated banking environments
+- **Management:** PMP, Scrum Master, ITIL, COBIT
+
+## What I'm learning
+
+- 🟦 TypeScript and React
+- 🟪 C# and ASP.NET Core Web API
+- 🐳 Docker, GitHub Actions and Azure deployment
+- 🤖 AI-assisted development
+
+## Coming soon
+
+**PowerBuilder → Web migration:** a customer management module moved from PowerBuilder to .NET + React, with authentication, automated tests and Azure deployment.
+
+## Contact
+
+- LinkedIn: www.linkedin.com/in/alexander-rodríguez-533551405
+- Correo: alexrr100@gmail.com
