@@ -1,3 +1,5 @@
+🇨🇷 Español · 🇺🇸 [English below](#hi-im-alexander-rodríguez-)
+
 # Hola, soy Alexander Rodríguez 👋
 
 **Desarrollador fullstack .NET en formación · 30+ años en TI bancaria · Modernización de sistemas legacy y ciberseguridad**
