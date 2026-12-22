@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hola, soy Alexander Rodríguez 👋
 
-<!--
-**alexrr100/alexrr100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollador fullstack .NET en formación · 30+ años en TI bancaria · Modernización de sistemas legacy y ciberseguridad**
 
-Here are some ideas to get you started:
+📍 San José, Costa Rica
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mí
+
+Llevo más de tres décadas en tecnología para la banca en Costa Rica y Panamá, como gerente de TI, infraestructura y ciberseguridad. Ahora vuelvo al código para unir esa experiencia con el desarrollo web moderno.
+
+Mi enfoque: **llevar sistemas legacy (PowerBuilder + SQL Server) a aplicaciones web seguras en la nube**, sin perder las reglas de negocio que los hacen valiosos.
+
+## Lo que ya domino
+
+- **Bases de datos:** SQL Server (desde la versión 6.5 hasta la actual)
+- **Desarrollo:** PowerBuilder (versiones 9 a 2022)
+- **Nube e infraestructura:** Microsoft Azure
+- **Seguridad:** ciberseguridad en entornos bancarios regulados
+- **Gestión:** PMP, Scrum Master, ITIL, COBIT
+
+## Lo que estoy aprendiendo
+
+- 🟦 TypeScript y React
+- 🟪 C# y ASP.NET Core Web API
+- 🐳 Docker, GitHub Actions y despliegue en Azure
+- 🤖 Desarrollo asistido por IA
+
+## Proyecto en camino
+
+**Migración PowerBuilder → Web:** un módulo de gestión de clientes llevado de PowerBuilder a .NET + React, con autenticación, pruebas automatizadas y despliegue en Azure.
+
+## Contacto
+
+- LinkedIn: www.linkedin.com/in/alexander-rodríguez-533551405
+- Correo: alexrr100@gmail.com
